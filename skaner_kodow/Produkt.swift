@@ -4,6 +4,7 @@
 //
 //  Created by barte on 24.11.2026.
 //
+
 import Foundation
 
 struct Produkt: Identifiable {
